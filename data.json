@@ -152,7 +152,8 @@
           "label": "Lead corresponding author"
         }
       },
-      "venue": "Submitted to AAAI 2027"
+      "venue": "AAAI 2027 (accepted)",
+      "venueZh": "AAAI 2027（已录用）"
     },
     {
       "title": "DBSGNav: Dual-Branch Semantic Gaussian Navigation with Near-Goal Map Refinement for Instance ImageGoal Navigation",

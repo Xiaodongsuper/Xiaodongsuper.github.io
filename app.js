@@ -194,7 +194,7 @@
       el('div', { class: 'paper-body' },
         el('h4', { class: 'paper-title', lang: 'en' }, paper.title),
         authors(paper.authors, paper.authorRoles ?? { [data.highlightName || '']: paper.highlightAuthorRole }),
-        el('div', { class: 'paper-meta' }, el('span', { class: 'venue' }, paper.venue),
+        el('div', { class: 'paper-meta' }, el('span', { class: 'venue' }, ui(paper.venueZh || paper.venue, paper.venue)),
           paper.ccf ? el('span', { class: 'classification' }, paper.ccf) : null,
           paperLinks(paper))));
   }
@@ -277,7 +277,7 @@
       ids.filter((id) => $(id)).forEach((id) => sectionObserver.observe($(id)));
     }
   }
-  fetch('data.json?v=20261201-marks', { cache: 'no-cache' })
+  fetch('data.json?v=20261201-accepted', { cache: 'no-cache' })
     .then((response) => {
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       return response.json();
