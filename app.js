@@ -124,8 +124,12 @@
     for (const match of value.matchAll(regex)) {
       const name = match[0];
       node.append(value.slice(last, match.index), name === me ? el('strong', {}, name) : name);
-      const role = roles[name]?.[locale];
-      if (role) node.append(ui(`（${role}）`, ` (${role})`));
+      const role = roles[name];
+      if (role?.mark) {
+        node.append(el('sup', { title: role.label, 'aria-label': role.label, lang: 'en' }, role.mark));
+      } else if (role?.[locale]) {
+        node.append(ui(`（${role[locale]}）`, ` (${role[locale]})`));
+      }
       last = match.index + match[0].length;
     }
     node.append(value.slice(last));
@@ -273,7 +277,7 @@
       ids.filter((id) => $(id)).forEach((id) => sectionObserver.observe($(id)));
     }
   }
-  fetch('data.json?v=20261201-roles', { cache: 'no-cache' })
+  fetch('data.json?v=20261201-marks', { cache: 'no-cache' })
     .then((response) => {
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       return response.json();
