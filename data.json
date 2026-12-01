@@ -142,9 +142,15 @@
     {
       "title": "SeeChem: A Diagnostic Benchmark for 3D Chemical Reasoning in Vision-Language Models",
       "authors": "Mingxian Li, Kun Xiang, Xiao Dong, Haoyuan Li, Zhao Zhen-Hua, Jingbin Tan, Terry Jingchen Zhang, Haiyang Hu, Yangle Fang, Kunkun Liu, Changzheng Zhang, Dandan Tu, Xiaodan Liang",
-      "highlightAuthorRole": {
-        "zh": "共同第一作者、共同通讯作者",
-        "en": "co-first and co-corresponding author"
+      "authorRoles": {
+        "Xiao Dong": {
+          "zh": "共同第一作者、共同通讯作者",
+          "en": "co-first and co-corresponding author"
+        },
+        "Xiaodan Liang": {
+          "zh": "主要通讯作者",
+          "en": "lead corresponding author"
+        }
       },
       "venue": "Submitted to AAAI 2027"
     },

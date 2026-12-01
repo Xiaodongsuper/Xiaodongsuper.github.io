@@ -113,14 +113,18 @@
       limit && items.length > limit ? el('details', { class: 'archive' },
         el('summary', {}, ui(`更早动态（${items.length - limit}）`, `Earlier news (${items.length - limit})`)), list(items.slice(limit))) : null);
   }
-  function authors(value = '', role) {
+  function authors(value = '', roles = {}) {
     const node = el('p', { class: 'authors' });
     const me = (data.highlightName || '').trim();
-    if (!me) { node.textContent = value; return node; }
-    const regex = new RegExp(`(?<![\\w])${me.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\w])`, 'g');
+    const names = [...new Set([me, ...Object.keys(roles)].filter(Boolean))];
+    if (!names.length) { node.textContent = value; return node; }
+    const pattern = names.map(name => name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
+    const regex = new RegExp(`(?<![\\w])(?:${pattern})(?![\\w])`, 'g');
     let last = 0;
     for (const match of value.matchAll(regex)) {
-      node.append(value.slice(last, match.index), el('strong', {}, match[0]));
+      const name = match[0];
+      node.append(value.slice(last, match.index), name === me ? el('strong', {}, name) : name);
+      const role = roles[name]?.[locale];
       if (role) node.append(ui(`（${role}）`, ` (${role})`));
       last = match.index + match[0].length;
     }
@@ -185,7 +189,7 @@
       image ? el('img', { src: image, alt: paper.title, loading: 'lazy', class: 'paper-image' }) : null,
       el('div', { class: 'paper-body' },
         el('h4', { class: 'paper-title', lang: 'en' }, paper.title),
-        authors(paper.authors, paper.highlightAuthorRole?.[locale]),
+        authors(paper.authors, paper.authorRoles ?? { [data.highlightName || '']: paper.highlightAuthorRole }),
         el('div', { class: 'paper-meta' }, el('span', { class: 'venue' }, paper.venue),
           paper.ccf ? el('span', { class: 'classification' }, paper.ccf) : null,
           paperLinks(paper))));
@@ -269,7 +273,7 @@
       ids.filter((id) => $(id)).forEach((id) => sectionObserver.observe($(id)));
     }
   }
-  fetch('data.json?v=20261201', { cache: 'no-cache' })
+  fetch('data.json?v=20261201-roles', { cache: 'no-cache' })
     .then((response) => {
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       return response.json();
