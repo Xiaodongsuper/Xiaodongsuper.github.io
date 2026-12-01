@@ -113,7 +113,7 @@
       limit && items.length > limit ? el('details', { class: 'archive' },
         el('summary', {}, ui(`更早动态（${items.length - limit}）`, `Earlier news (${items.length - limit})`)), list(items.slice(limit))) : null);
   }
-  function authors(value = '') {
+  function authors(value = '', role) {
     const node = el('p', { class: 'authors' });
     const me = (data.highlightName || '').trim();
     if (!me) { node.textContent = value; return node; }
@@ -121,6 +121,7 @@
     let last = 0;
     for (const match of value.matchAll(regex)) {
       node.append(value.slice(last, match.index), el('strong', {}, match[0]));
+      if (role) node.append(ui(`（${role}）`, ` (${role})`));
       last = match.index + match[0].length;
     }
     node.append(value.slice(last));
@@ -184,7 +185,7 @@
       image ? el('img', { src: image, alt: paper.title, loading: 'lazy', class: 'paper-image' }) : null,
       el('div', { class: 'paper-body' },
         el('h4', { class: 'paper-title', lang: 'en' }, paper.title),
-        authors(paper.authors),
+        authors(paper.authors, paper.highlightAuthorRole?.[locale]),
         el('div', { class: 'paper-meta' }, el('span', { class: 'venue' }, paper.venue),
           paper.ccf ? el('span', { class: 'classification' }, paper.ccf) : null,
           paperLinks(paper))));
@@ -268,7 +269,7 @@
       ids.filter((id) => $(id)).forEach((id) => sectionObserver.observe($(id)));
     }
   }
-  fetch('data.json?v=20261123-news', { cache: 'no-cache' })
+  fetch('data.json?v=20261201', { cache: 'no-cache' })
     .then((response) => {
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       return response.json();

@@ -140,6 +140,15 @@
   ],
   "publications": [
     {
+      "title": "SeeChem: A Diagnostic Benchmark for 3D Chemical Reasoning in Vision-Language Models",
+      "authors": "Mingxian Li, Kun Xiang, Xiao Dong, Haoyuan Li, Zhao Zhen-Hua, Jingbin Tan, Terry Jingchen Zhang, Haiyang Hu, Yangle Fang, Kunkun Liu, Changzheng Zhang, Dandan Tu, Xiaodan Liang",
+      "highlightAuthorRole": {
+        "zh": "共同第一作者、共同通讯作者",
+        "en": "co-first and co-corresponding author"
+      },
+      "venue": "Submitted to AAAI 2027"
+    },
+    {
       "title": "DBSGNav: Dual-Branch Semantic Gaussian Navigation with Near-Goal Map Refinement for Instance ImageGoal Navigation",
       "authors": "Xiaosa Chang, Lei Zhu, Yixiu Liu, Li Liu, Xiao Dong*, Huaxiang Zhang",
       "venue": "Pattern Recognition, 2026",
@@ -570,7 +579,7 @@
       "text": "TPAMI, TIP, TMM, TCSVT, NN, ESWA, KBS, IS, IPM"
     }
   ],
-  "footer": "最后更新：2026-11",
+  "footer": "最后更新：2026-12",
   "translations": {
     "en": {
       "lang": "en",
@@ -598,7 +607,7 @@
         "education": "Education",
         "projects": "Open-source Projects"
       },
-      "footer": "Last updated: 2026-11",
+      "footer": "Last updated: 2026-12",
       "recruit": {
         "intro": "We welcome undergraduate research interns and prospective master’s students interested in computer vision and multimodal AI. Please contact dx.icandoit@gmail.com if you would like to join the group.",
         "groups": [
