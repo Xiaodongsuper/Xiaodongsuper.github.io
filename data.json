@@ -43,6 +43,12 @@
   ],
   "news": [
     {
+      "date": "2026.12",
+      "text": "SeeChem 被 AAAI 2027 接收。",
+      "journal": "AAAI 2027",
+      "journalRank": "CCF A 类"
+    },
+    {
       "date": "2026",
       "text": "DBSGNav 被 Pattern Recognition 接收。",
       "journal": "Pattern Recognition",
@@ -659,6 +665,12 @@
         ]
       },
       "news": [
+        {
+          "date": "2026.12",
+          "text": "SeeChem was accepted at AAAI 2027.",
+          "journal": "AAAI 2027",
+          "journalRank": "CCF A"
+        },
         {
           "date": "2026",
           "text": "DBSGNav was accepted by Pattern Recognition.",
