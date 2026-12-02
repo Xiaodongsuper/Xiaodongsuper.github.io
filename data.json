@@ -164,6 +164,10 @@
     {
       "title": "EventLens: Event-Aware Hierarchical Evidence Construction for Long-Video Understanding",
       "authors": "Zhengkun Zhu, Xiao Dong, Xu Yang, Yixiu Liu, Zhilou Yu, Li Liu, Huaxiang Zhang",
+      "authorRoles": {
+        "Zhengkun Zhu": { "mark": "†", "label": "Co-first author" },
+        "Xiao Dong": { "mark": "†", "label": "Co-first author" }
+      },
       "venue": "IEEE TCSVT, 2026",
       "image": "",
       "links": [
