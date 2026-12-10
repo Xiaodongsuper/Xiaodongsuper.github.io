@@ -163,12 +163,24 @@
         }
       },
       "venue": "AAAI 2027 (accepted)",
-      "venueZh": "AAAI 2027（已录用）"
+      "venueZh": "AAAI 2027（已录用）",
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.14655"
+        }
+      ]
     },
     {
       "title": "DBSGNav: Dual-Branch Semantic Gaussian Navigation with Near-Goal Map Refinement for Instance ImageGoal Navigation",
       "authors": "Xiaosa Chang, Lei Zhu, Yixiu Liu, Li Liu, Xiao Dong*, Huaxiang Zhang",
       "venue": "Pattern Recognition, 2026",
+      "links": [
+        {
+          "label": "ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0031320326023915?dgcid=coauthor"
+        }
+      ],
       "code": "https://github.com/ActivityUser/DBSGNav_code"
     },
     {
