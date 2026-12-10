@@ -166,7 +166,7 @@
       "venueZh": "AAAI 2027（已录用）",
       "links": [
         {
-          "label": "arXiv",
+          "label": "PDF",
           "url": "https://arxiv.org/abs/2612.14655"
         }
       ]
@@ -177,7 +177,7 @@
       "venue": "Pattern Recognition, 2026",
       "links": [
         {
-          "label": "ScienceDirect",
+          "label": "PDF",
           "url": "https://www.sciencedirect.com/science/article/pii/S0031320326023915?dgcid=coauthor"
         }
       ],
