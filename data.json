@@ -168,6 +168,11 @@
         {
           "label": "PDF",
           "url": "https://arxiv.org/abs/2612.14655"
+        },
+        {
+          "label": "Project",
+          "url": "https://seechem.github.io/",
+          "icon": "github"
         }
       ]
     },

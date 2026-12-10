@@ -178,6 +178,10 @@
         anchor.setAttribute('aria-label', `${paper.title} — ${ui('PDF 全文', 'Full-text PDF')}`);
         anchor.setAttribute('title', ui('打开论文 PDF', 'Open paper PDF'));
         anchor.replaceChildren(pdfIcon(), el('span', {}, 'PDF'));
+      } else if (item.icon === 'github') {
+        anchor.classList.add('code-link');
+        anchor.setAttribute('aria-label', `${paper.title} — ${item.label}`);
+        anchor.prepend(githubIcon());
       } else if (isGitHub(anchor.href)) {
         anchor.classList.add('code-link');
         anchor.setAttribute('aria-label', `${paper.title} — ${ui('GitHub 代码', 'GitHub code')}`);
@@ -277,7 +281,7 @@
       ids.filter((id) => $(id)).forEach((id) => sectionObserver.observe($(id)));
     }
   }
-  fetch('data.json?v=20261201-accepted', { cache: 'no-cache' })
+  fetch('data.json?v=seechem-project', { cache: 'no-cache' })
     .then((response) => {
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       return response.json();
