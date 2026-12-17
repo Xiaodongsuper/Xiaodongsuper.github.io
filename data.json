@@ -251,8 +251,9 @@
     {
       "title": "Remembering Through Change: Provenance-Preserving Hypergraph Memory for Multimodal Agents",
       "authors": "Jielong Tang, Ling-An Zeng, Xujie Yuan, Xiao Dong, Zhiqian Xia, Qingfeng Li, Shixiong Kai, Kaichao Liang, Rong Yao, Jian Yin",
-      "venue": "arXiv preprint arXiv:2610.29995, 2026",
-      "year": 2026,
+      "venue": "ICLR 2027 (accepted)",
+      "venueZh": "ICLR 2027（已录用）",
+      "year": 2027,
       "selected": false,
       "image": "",
       "links": [
