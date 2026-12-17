@@ -48,6 +48,12 @@
   "news": [
     {
       "date": "2026.12",
+      "text": "Remembering Through Change 被 ICLR 2027 录用。",
+      "journal": "ICLR 2027",
+      "journalRank": "CCF A 类"
+    },
+    {
+      "date": "2026.12",
       "text": "SeeChem 被 AAAI 2027 接收。",
       "journal": "AAAI 2027",
       "journalRank": "CCF A 类"
@@ -687,6 +693,12 @@
         ]
       },
       "news": [
+        {
+          "date": "2026.12",
+          "text": "Remembering Through Change was accepted at ICLR 2027.",
+          "journal": "ICLR 2027",
+          "journalRank": "CCF A"
+        },
         {
           "date": "2026.12",
           "text": "SeeChem was accepted at AAAI 2027.",
